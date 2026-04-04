@@ -26,6 +26,13 @@
 
 ---
 
+---
+## 📊 Diagram
+
+![Project Diagram](diagrams/diagram1.png)
+
+---
+
 ## 🧠 Concepts Covered
 
 ### 🔹 IP Addressing (IPv4)
