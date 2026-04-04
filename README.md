@@ -1,9 +1,7 @@
----
 
 ## 📋 Repository Overview
 
-**netpractice_42** is a networking fundamentals project from the 42 School curriculum.
-It provides hands-on experience with **TCP/IP networking concepts**, focusing on IP addressing, subnetting, routing, and network configuration through a series of progressively challenging scenarios.
+**netpractice_42** is a networking fundamentals project from the 42 School curriculum. It provides hands-on experience with **TCP/IP networking concepts**, focusing on IP addressing, subnetting, routing, and network configuration through a series of progressively challenging scenarios.
 
 ---
 
